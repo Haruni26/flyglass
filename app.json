@@ -32,6 +32,26 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Show the sky behind nearby flight labels.",
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Find flights nearby and calculate their direction."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Use phone tilt to line up flight labels."
+        }
       ]
     ],
     "experiments": {
